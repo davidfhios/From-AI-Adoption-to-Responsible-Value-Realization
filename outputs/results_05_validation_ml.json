@@ -1,0 +1,113 @@
+{
+  "two_cluster_intermediate_with_higher": {
+    "eleven": "41 of 47",
+    "eight": "37 of 46",
+    "seven": "35 of 41"
+  },
+  "bootstrap_eleven_1000_median_ari": 0.8345575876526707,
+  "ward_ari_eleven": 0.6518248873056398,
+  "challenge_selected_by_profile": {
+    "Data management": {
+      "P1": "5 of 12",
+      "P2": "40 of 47",
+      "P3": "12 of 17"
+    },
+    "Governance": {
+      "P1": "6 of 12",
+      "P2": "29 of 47",
+      "P3": "6 of 17"
+    },
+    "Organizational culture": {
+      "P1": "3 of 12",
+      "P2": "27 of 47",
+      "P3": "5 of 17"
+    },
+    "Ethics": {
+      "P1": "5 of 12",
+      "P2": "19 of 47",
+      "P3": "8 of 17"
+    },
+    "Leadership": {
+      "P1": "3 of 12",
+      "P2": "16 of 47",
+      "P3": "2 of 17"
+    }
+  },
+  "legal_by_profile": {
+    "P1": 2,
+    "P2": 17,
+    "P3": 0
+  },
+  "high_involvement_by_profile": {
+    "P1": "2 of 12",
+    "P2": "29 of 47",
+    "P3": "8 of 17"
+  },
+  "rf_balanced_accuracy": [
+    0.9566666666666667,
+    0.06827383739345537
+  ],
+  "tree_balanced_accuracy": [
+    0.872962962962963,
+    0.09232554081600848
+  ],
+  "spearman_kw_vs_impurity": 0.7454545454545456,
+  "spearman_kw_vs_permutation": 0.6818181818181819,
+  "importance_ranks": {
+    "Data governance": {
+      "rank_impurity": 1,
+      "rank_permutation": 1,
+      "rank_kruskal_eta2_H": 2
+    },
+    "Risk assessment": {
+      "rank_impurity": 2,
+      "rank_permutation": 2,
+      "rank_kruskal_eta2_H": 5
+    },
+    "Responsible AI readiness": {
+      "rank_impurity": 3,
+      "rank_permutation": 3,
+      "rank_kruskal_eta2_H": 1
+    },
+    "Strategic alignment": {
+      "rank_impurity": 4,
+      "rank_permutation": 4,
+      "rank_kruskal_eta2_H": 9
+    },
+    "Defined responsibilities": {
+      "rank_impurity": 5,
+      "rank_permutation": 5,
+      "rank_kruskal_eta2_H": 3
+    },
+    "Leadership understanding": {
+      "rank_impurity": 6,
+      "rank_permutation": 9,
+      "rank_kruskal_eta2_H": 6
+    },
+    "Ethical guidelines": {
+      "rank_impurity": 7,
+      "rank_permutation": 6,
+      "rank_kruskal_eta2_H": 4
+    },
+    "Cross-functional coordination": {
+      "rank_impurity": 8,
+      "rank_permutation": 7,
+      "rank_kruskal_eta2_H": 8
+    },
+    "Organizational AI maturity": {
+      "rank_impurity": 9,
+      "rank_permutation": 10,
+      "rank_kruskal_eta2_H": 7
+    },
+    "Governance structures": {
+      "rank_impurity": 10,
+      "rank_permutation": 8,
+      "rank_kruskal_eta2_H": 10
+    },
+    "Perceived AI business value": {
+      "rank_impurity": 11,
+      "rank_permutation": 11,
+      "rank_kruskal_eta2_H": 11
+    }
+  }
+}

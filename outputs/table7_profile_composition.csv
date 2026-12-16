@@ -1,0 +1,9 @@
+characteristic,chi2,df,p_permutation,cramers_v,p_holm
+Involvement in AI initiatives,18.21,4,0.002,0.35,
+Professional background,17.72,6,0.005,0.34,
+Sector,14.34,8,0.072,0.31,
+Challenge: Data management,9.85,2,0.005,0.36,0.027
+Challenge: Governance,3.59,2,0.156,0.22,0.468
+Challenge: Organizational culture,6.49,2,0.041,0.29,0.166
+Challenge: Ethics,0.23,2,0.941,0.05,0.941
+Challenge: Leadership,3.15,2,0.228,0.2,0.468

@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article and this repository."
+title: "Data and code for: From AI Adoption to Responsible Value Realization: Exploring the AI Value–Governance Gap"
+type: software
+authors:
+  - family-names: "López-López"
+    given-names: "David"
+    affiliation: "Universitat Oberta de Catalunya; ESADE Business School, Universitat Ramon Llull"
+  - family-names: "Bara Iniesta"
+    given-names: "Marc"
+    affiliation: "Universitat Oberta de Catalunya"
+  - family-names: "Fondevila-Gascón"
+    given-names: "Joan-Francesc"
+    affiliation: "Blanquerna School of Communication and International Relations, Universitat Ramon Llull"
+  - family-names: "Marco-Simó"
+    given-names: "Josep-Maria"
+    affiliation: "Universitat Oberta de Catalunya"
+repository-code: "https://github.com/davidfhios/From-AI-Adoption-to-Responsible-Value-Realization"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - artificial intelligence
+  - AI governance
+  - post-adoption
+  - value realization
+  - responsible AI
+preferred-citation:
+  type: article
+  title: "From AI Adoption to Responsible Value Realization: Exploring the AI Value–Governance Gap"
+  authors:
+    - family-names: "López-López"
+      given-names: "David"
+    - family-names: "Bara Iniesta"
+      given-names: "Marc"
+    - family-names: "Fondevila-Gascón"
+      given-names: "Joan-Francesc"
+    - family-names: "Marco-Simó"
+      given-names: "Josep-Maria"
+  journal: "Information Systems Frontiers"
+  status: in-preparation

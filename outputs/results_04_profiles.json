@@ -1,0 +1,65 @@
+{
+  "eleven_means_data_governance": {
+    "P1": 1.58,
+    "P2": 2.57,
+    "P3": 4.24
+  },
+  "eleven_means_risk": {
+    "P1": 1.17,
+    "P2": 2.64,
+    "P3": 3.71
+  },
+  "silhouette": {
+    "eleven": {
+      "2": 0.34396611154800283,
+      "3": 0.30889396331587854
+    },
+    "eight": {
+      "2": 0.34505243164563554,
+      "3": 0.33460268119359626
+    },
+    "seven": {
+      "2": 0.34226962210515266,
+      "3": 0.3402675853695422
+    }
+  },
+  "ari_eleven_eight": 0.872218765458914,
+  "ari_eight_seven": 0.8127964372206158,
+  "seven_value_kruskal": {
+    "H": 8.82496094538346,
+    "p": 0.012125065104960468
+  },
+  "seven_value_mannwhitney_holm": {
+    "P2-P1": 0.03570392676366452,
+    "P2-P3": 0.03958678240861267,
+    "P1-P3": 0.5812480106083128
+  },
+  "eight_high_involvement": {
+    "P1": "2 of 11",
+    "P2": "29 of 46",
+    "P3": "8 of 19"
+  },
+  "ols_higher_minus_intermediate": {
+    "unadjusted": [
+      -0.561784897025174,
+      0.03680253554327059
+    ],
+    "adjusted_for_involvement": [
+      -0.3795543957571279,
+      0.1523485440576964
+    ]
+  },
+  "bootstrap_eight_300": {
+    "median": 0.8352772708044658,
+    "mean": 0.8314595218067324
+  },
+  "alternative_algorithms": {
+    "kmedoids_ranks": 0.471931544810147,
+    "average_linkage_percentile_ranks": 0.7970752932741635,
+    "average_linkage_minmax_ranks": 0.4228204000956452
+  },
+  "pca_variance": [
+    0.6161382680759193,
+    0.12126908904136424
+  ]
+}

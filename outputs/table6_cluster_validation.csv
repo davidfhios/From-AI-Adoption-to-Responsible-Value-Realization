@@ -1,0 +1,13 @@
+specification,k,silhouette,davies_bouldin,calinski_harabasz
+eleven,2,0.344,1.081,42.5
+eleven,3,0.309,1.126,42.32
+eleven,4,0.231,1.326,35.62
+eleven,5,0.21,1.472,31.6
+eight,2,0.345,1.045,46.91
+eight,3,0.335,1.049,49.56
+eight,4,0.245,1.315,42.46
+eight,5,0.238,1.302,37.19
+seven,2,0.342,0.992,49.99
+seven,3,0.34,1.06,55.07
+seven,4,0.242,1.319,44.09
+seven,5,0.274,1.162,38.22

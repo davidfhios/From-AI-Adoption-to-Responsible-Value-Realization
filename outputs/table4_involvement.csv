@@ -1,0 +1,6 @@
+involvement,n,Perceived value mean,Perceived value sd,Strategic alignment mean,Strategic alignment sd,Governance score mean,Governance score sd,Value minus governance mean,Value minus governance sd
+high,39.0,4.69,0.66,4.26,0.91,3.0,0.65,1.69,1.05
+medium,29.0,3.86,0.99,3.62,0.94,2.96,0.9,0.91,1.24
+low_or_none,8.0,2.0,1.07,2.12,1.36,2.34,1.35,-0.34,1.14
+H,,33.26,,21.75,,2.3,,18.06,
+p,,<0.001,,<0.001,,0.316,,<0.001,

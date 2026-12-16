@@ -1,0 +1,50 @@
+{
+  "n": 76,
+  "value_4_5": 57,
+  "value_4_5_risk_1_2": 22,
+  "value_4_5_risk_3": 27,
+  "value_4_5_risk_4_5": 8,
+  "value_5": 38,
+  "value_5_risk_le3": 35,
+  "mean_value": 4.092105263157895,
+  "mean_value_ci": [
+    3.8289473684210527,
+    4.342105263157895
+  ],
+  "mean_governance": 2.913533834586466,
+  "mean_governance_ci": [
+    2.7199248120300754,
+    3.1033834586466162
+  ],
+  "mean_contrast": 1.1785714285714286,
+  "mean_contrast_ci": [
+    0.8928101503759397,
+    1.4624060150375942
+  ],
+  "contrast_positive": 58,
+  "contrast_zero": 8,
+  "contrast_negative": 10,
+  "cronbach_alpha_governance": 0.9262105794905102,
+  "challenges_pct": {
+    "Data management": 75.0,
+    "Governance": 53.9,
+    "Organizational culture": 46.1,
+    "Ethics": 42.1,
+    "Leadership": 27.6
+  },
+  "sector_pct": {
+    "finance": 30.3,
+    "technology": 22.4,
+    "services": 21.1,
+    "industry": 11.8,
+    "other": 7.9,
+    "automotive": 6.6
+  },
+  "involvement_counts": {
+    "high": 39,
+    "medium": 29,
+    "low": 5,
+    "none": 3
+  },
+  "high_medium_involvement_pct": 89.5
+}

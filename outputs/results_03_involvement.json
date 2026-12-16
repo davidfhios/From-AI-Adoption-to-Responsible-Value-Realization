@@ -1,0 +1,60 @@
+{
+  "governance_diff_high_minus_medium": 0.04433497536945774,
+  "governance_diff_ci": [
+    -0.32501894657067193,
+    0.42457370215990803
+  ],
+  "contrast_diff_high_minus_medium": 0.7859037514209929,
+  "contrast_diff_ci": [
+    0.24264241505620832,
+    1.328154604016673
+  ],
+  "mannwhitney_contrast_p": 0.0066243334192190905,
+  "pct_value_gt_gov_high": 94.9,
+  "pct_value_gt_gov_medium": 65.5,
+  "rho_involvement_value": 0.6481673941163583,
+  "rho_involvement_value_ci": [
+    0.47135316276558703,
+    0.7931841849247614
+  ],
+  "rho_involvement_alignment": 0.5285306669948062,
+  "rho_involvement_governance": 0.1444453943050166,
+  "rho_involvement_governance_ci": [
+    -0.11032892109988093,
+    0.3915915702022849
+  ],
+  "rho_value_governance_medium_high": -0.04870842949800756,
+  "rho_value_governance_medium_high_p": 0.6932506335797787,
+  "partial_rho_value_governance_given_involvement": -0.03576698930013637,
+  "partial_rho_ci": [
+    -0.2927310818024457,
+    0.2207792250535622
+  ],
+  "challenges_pct_by_involvement": {
+    "Data management": {
+      "high": 90,
+      "medium": 69,
+      "low_or_none": 25
+    },
+    "Governance": {
+      "high": 62,
+      "medium": 52,
+      "low_or_none": 25
+    },
+    "Organizational culture": {
+      "high": 56,
+      "medium": 41,
+      "low_or_none": 12
+    },
+    "Ethics": {
+      "high": 41,
+      "medium": 48,
+      "low_or_none": 25
+    },
+    "Leadership": {
+      "high": 33,
+      "medium": 24,
+      "low_or_none": 12
+    }
+  }
+}

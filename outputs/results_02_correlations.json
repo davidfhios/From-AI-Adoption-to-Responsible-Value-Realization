@@ -1,0 +1,38 @@
+{
+  "pearson_value": {
+    "Governance structures": 0.24,
+    "Defined responsibilities": 0.21,
+    "Leadership understanding": 0.06,
+    "Ethical guidelines": 0.12,
+    "Data governance": 0.12,
+    "Cross-functional coordination": 0.35,
+    "Risk assessment": 0.19,
+    "Strategic alignment": 0.59,
+    "Responsible AI readiness": 0.29,
+    "Organizational AI maturity": 0.41
+  },
+  "pearson_alignment_vs_governance_range": [
+    0.41,
+    0.64
+  ],
+  "spearman_value": {
+    "Governance structures": 0.17,
+    "Defined responsibilities": 0.16,
+    "Leadership understanding": 0.0,
+    "Ethical guidelines": 0.01,
+    "Data governance": -0.02,
+    "Cross-functional coordination": 0.24,
+    "Risk assessment": 0.06,
+    "Strategic alignment": 0.53,
+    "Responsible AI readiness": 0.13,
+    "Organizational AI maturity": 0.29
+  },
+  "spearman_value_governance": 0.06667394332281866,
+  "spearman_value_governance_ci": [
+    -0.1932037659321736,
+    0.32205196498576816
+  ],
+  "below_max_n": 38,
+  "below_max_rho": 0.14611706393852467,
+  "below_max_p": 0.3813841978889877
+}
